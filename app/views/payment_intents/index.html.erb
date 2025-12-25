@@ -1,0 +1,12 @@
+<!-- app/views/payment_intents/index.html.erb -->
+<h1>Mini Stripe Payment Intent Demo</h1>
+
+<div data-controller="payment">
+  <button data-action="click->payment#pay">
+    Pay $50
+  </button>
+
+  <p data-payment-target="status">
+    Ready
+  </p>
+</div>
